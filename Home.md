@@ -1,0 +1,25 @@
+# Welcome to the PassBro wiki!
+
+Let´s collect some ideas here:
+
+## Software:
+Basic concept:
+- Menu structure
+- Login and authentication process
+- Creating strong passwords
+- Template usecases (like github, paypal, etc.)
+
+Features:
+- Backup
+
+## Hardware:
+Design ideas:
+- Shape concept
+- Materials
+- Buttons vs. Touch (or how to handle input)
+- Light & status feedback
+
+Features:
+- Charging the battery
+- Keyring and fastening
+- Shake sensor (generating random passwords)
