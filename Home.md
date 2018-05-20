@@ -17,7 +17,7 @@ Features:
 
 ## Hardware:
 Design ideas:
-- Shape concept
+- Case design concept
 - Materials
 - Colors
 - Buttons vs. Touch (or how to handle input)
