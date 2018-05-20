@@ -27,3 +27,8 @@ Features:
 - Charging the battery
 - Keyring and fastening
 - Shake sensor (generating random passwords)
+
+
+## Open Questions
+
+- How to handle texts longer than display size?
