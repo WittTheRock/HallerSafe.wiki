@@ -2,6 +2,9 @@
 
 Let´s collect some ideas here:
 
+## Design:
+- Logo
+
 ## Software:
 Basic concept:
 - Menu structure
@@ -16,6 +19,7 @@ Features:
 Design ideas:
 - Shape concept
 - Materials
+- Colors
 - Buttons vs. Touch (or how to handle input)
 - Light & status feedback
 
