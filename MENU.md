@@ -34,6 +34,10 @@ Change OwnerInfo -> 008
 
 Change color -> 009
 
+Show battery state -> 010
+
+Show about -> 011
+
 ### 005:
 
 ### 006:
@@ -46,6 +50,10 @@ Show login master code ->
 ### 008:
 
 ### 009:
+
+### 010:
+
+### 011:
 
 * OwnerInfo can be free selected 3 x 16 characters.
 
